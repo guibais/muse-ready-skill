@@ -4,6 +4,10 @@ A reusable **Agent Skill** that teaches AI coding tools (Claude Code, Cursor, Co
 
 > An interface that works for screen readers works for agents. This skill treats semantic accessibility as the API an agent uses to operate your app.
 
+## Not just for Muse
+
+Muse is the name, not the limit. The skill applies to **any agentic AI that navigates interfaces on a user's behalf**: browser and computer-use agents (Claude, ChatGPT agent / Operator, Gemini, Copilot), mobile assistants that drive native apps, and automation frameworks such as Playwright or Maestro. They differ in how they look at the screen — accessibility tree, DOM, screenshots, or a mix — but all of them act more reliably when every control exposes a clear **role**, a unique **name**, its current **state**, and a deterministic way to trigger it. As a bonus, the same fixes improve the experience for screen-reader users.
+
 The skill content (`SKILL.md` and references) is written in Brazilian Portuguese; AI tools read and apply it regardless of the language you prompt them in.
 
 ## Structure

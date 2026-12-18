@@ -7,6 +7,8 @@ description: Audita e refatora apps web (React, Next.js, Vue, HTML) e mobile (Re
 
 Agentes pessoais de IA (Muse da Meta e similares) não "veem" a tela como uma pessoa. Eles leem, principalmente, a **Árvore de Acessibilidade** — a mesma estrutura usada por leitores de tela — e às vezes a combinam com capturas de tela. Cada nó tem **role** (o que é), **name** (como se chama), **state/value** (como está) e **ações** possíveis. Se esses quatro campos estão errados ou vazios, o agente adivinha, clica no lugar errado ou desiste.
 
+**Não é só para o Muse.** O nome é uma referência, não um limite: as mesmas regras valem para qualquer IA agêntica que navega interfaces em nome do usuário — agentes de navegador e de computer use (Claude, ChatGPT agent / Operator, Gemini, Copilot), assistentes que operam apps nativos no celular e frameworks de automação (Playwright, Maestro). Uns leem a árvore, outros o DOM, outros capturas de tela, mas todos acertam mais quando cada controle expõe role, nome, estado e um caminho determinístico de ação. De quebra, usuários de leitores de tela também ganham.
+
 O objetivo desta skill é que cada elemento interativo responda, sem ambiguidade, a quatro perguntas:
 
 1. **O que é?** → role nativo correto (`button`, `link`, `textbox`, `checkbox`, `tab`…).
