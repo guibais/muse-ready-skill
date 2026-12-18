@@ -69,3 +69,7 @@ Scans HTML/JSX/TSX/Vue/Svelte/Astro and React Native files (handling multi-line 
 - Exit code `0` when nothing is found, `1` when there are findings (handy as a CI warning), `2` on usage error.
 - `MAX=50` changes how many hits are listed per rule; `NO_COLOR=1` disables colors.
 - It is heuristic (pattern-based): treat each hit as a candidate and confirm it in the code. Real linters (`eslint-plugin-jsx-a11y`, `eslint-plugin-vuejs-accessibility`, `eslint-plugin-react-native-a11y`, axe, Lighthouse) take precedence when available.
+
+## License
+
+[MIT](LICENSE)
